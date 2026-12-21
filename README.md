@@ -1,5 +1,4 @@
-<img src="https://github.com/TheAM.png" width="96" align="right" alt="AdebolaMichael.png">
-
+<img src="https://github.com/AdebolaMichael.png" width="96" align="right" alt="TheAM logo">
 # Hi, I'm Adebola Michael 👋
 
 **TheAM · AI content systems**
